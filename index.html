@@ -1,55 +1,76 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  >
+
   <link rel="stylesheet" href="style.css">
+
   <title>Mapa Interactivo Bosa</title>
+
 </head>
+
+
 <body>
 
+  <!-- =====================================================
+       INTRO / PUERTAS
+  ====================================================== -->
+
   <div id="intro">
-  
-  <div class="puerta izquierda"></div>
-  <div class="puerta derecha"></div>
 
-  <div class="intro-contenido">
-    <h1>BOSA INTERACTIVA</h1>
-    <p>Explora el territorio desde una experiencia audiovisual e interactiva</p>
+    <div class="puerta izquierda"></div>
+    <div class="puerta derecha"></div>
 
-    <button id="entrar">Entrar al recurso</button>
+    <div class="intro-contenido">
+
+      <h1>BOSA INTERACTIVA</h1>
+
+      <p>
+        Explora el territorio desde una experiencia
+        audiovisual e interactiva
+      </p>
+
+      <button id="entrar">
+        Entrar al recurso
+      </button>
+
+    </div>
+
   </div>
 
-</div>
+
+  <!-- =====================================================
+       AR 8TH WALL
+  ====================================================== -->
+
+  <div class="ar-container">
+
+    <iframe
+      src="https://danipk8.github.io/PruebaUnadAr-RepoGithub-/"
+      allow="camera; microphone; gyroscope; accelerometer; fullscreen"
+      allowfullscreen>
+      Tu navegador no soporta marcos flotantes.
+    </iframe>
+
+  </div>
 
 
-    <iframe src="https://danipk8.github.io/PruebaUnadAr-RepoGithub-/" width="100%" height="500px">
-  Tu navegador no soporta marcos flotantes.
-</iframe>
+  <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+
+  <script type="module" src="./main.js"></script>
 
 
-
-<main>
-
-
-
-
-
-
-   <script type="module" src="./main.js"></script>
-
- </div>
-
-</div>
-
-
-</main>
-
-
-  
 </body>
+
 </html>
-
-
-
 

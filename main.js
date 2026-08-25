@@ -1,14 +1,28 @@
 
+// =========================================================
+// FUNCIÓN PARA ABRIR LAS PUERTAS DE LA INTRO
+// =========================================================
 
-//Fubcion para abrir puertas de intro
-document.getElementById("entrar").addEventListener("click", () => {
-  
-  const intro = document.getElementById("intro");
+const botonEntrar = document.getElementById("entrar");
+const intro = document.getElementById("intro");
 
-  intro.classList.add("abrir");
 
-  setTimeout(() => {
-    intro.style.display = "none";
-  }, 1200);
+if (botonEntrar && intro) {
 
-});
+    botonEntrar.addEventListener("click", () => {
+
+        // Activamos la animación de apertura
+        intro.classList.add("abrir");
+
+
+        // Después de la animación,
+        // eliminamos completamente la intro
+        setTimeout(() => {
+
+            intro.style.display = "none";
+
+        }, 1200);
+
+    });
+
+}
